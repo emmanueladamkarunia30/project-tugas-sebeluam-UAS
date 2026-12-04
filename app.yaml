@@ -29,12 +29,10 @@ jobs:
     retries: 0
     action:
       execute:
-        command: php
+        command: bash
         cli_args:
-          - "artisan"
-          - "migrate"
-          - "--force"
-          - "--no-interaction"
+          - "-lc"
+          - "php artisan migrate --force --no-interaction"
 
 name: project-tugas-sebeluam-uas
 owner: emmanueladamkarunia30
