@@ -66,7 +66,8 @@
                     @endif
                     <p class="small text-muted-pk mt-3 mb-1">{{ $item->tanggal->translatedFormat('d F Y') }}</p>
                     <h3 class="h5"><a class="text-decoration-none" href="{{ route('berita.show', $item) }}">{{ $item->judul }}</a></h3>
-                    <p class="text-muted-pk small mb-0">{{ \Illuminate\Support\Str::limit(strip_tags($item->isi), 90) }}</p>
+                    <p class="text-muted-pk small">{{ \Illuminate\Support\Str::limit(strip_tags($item->isi), 90) }}</p>
+                    <a href="{{ route('berita.show', $item) }}" class="btn btn-pk btn-sm">Lihat Detail</a>
                 </div>
             </div>
         @empty

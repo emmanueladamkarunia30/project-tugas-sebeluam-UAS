@@ -23,6 +23,7 @@
                 <span class="small text-muted-pk ms-2">{{ $item->tanggal->translatedFormat('d F Y') }}</span>
                 <h2 class="h5 mt-2"><a class="text-decoration-none" href="{{ route('berita.show', $item) }}">{{ $item->judul }}</a></h2>
                 <p class="text-muted-pk small mb-0">{{ \Illuminate\Support\Str::limit(strip_tags($item->isi), 160) }}</p>
+                <a href="{{ route('berita.show', $item) }}" class="btn btn-pk btn-sm mt-3">Lihat Detail</a>
             </div>
         </div>
     @empty
