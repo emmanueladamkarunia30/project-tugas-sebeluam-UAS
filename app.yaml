@@ -32,7 +32,9 @@ jobs:
         cli_args:
           - artisan
           - migrate
+          - --seed
           - --force
+
 name: project-tugas-sebeluam-uas
 owner: emmanueladamkarunia30
 package: sha256:2be033b24c96a2f8ffc89859a5b85564d48d8c3843eb4b9aad742f0aa97655f6
