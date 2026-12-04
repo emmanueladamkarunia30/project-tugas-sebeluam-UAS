@@ -21,6 +21,7 @@ enable_email: true
 
 env:
   PHPIX_PHP_THREADS: '4'
+  CI: 'true'
 
 jobs:
   - name: after_deploy
