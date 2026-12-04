@@ -26,14 +26,13 @@ jobs:
   - name: after_deploy
     trigger: post-deployment
     timeout: 5m
-    retries: 0
     action:
       execute:
-        command: bash
+        command: php
         cli_args:
-          - "-lc"
-          - "php artisan migrate --force --no-interaction"
-
+          - artisan
+          - migrate
+          - --force
 name: project-tugas-sebeluam-uas
 owner: emmanueladamkarunia30
 package: sha256:2be033b24c96a2f8ffc89859a5b85564d48d8c3843eb4b9aad742f0aa97655f6
